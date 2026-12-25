@@ -1,0 +1,76 @@
+name: Update Phnom Penh Weather
+
+on:
+  schedule:
+    # Runs every day at 00:05 Cambodia time (17:05 UTC)
+    - cron: '5 17 * * *'
+  workflow_dispatch: # Allows manual testing from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update-weather:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch weather and update README
+        env:
+          WEATHER_API_KEY: ${{ secrets.WEATHER_API_KEY }}
+        run: |
+          python3 - << 'EOF'
+          import json, os, re, urllib.request
+          from datetime import datetime
+
+          api_key = os.environ["WEATHER_API_KEY"]
+          url = f"https://api.weatherapi.com/v1/forecast.json?key={api_key}&q=Phnom%20Penh&days=1&aqi=no&alerts=no"
+
+          with urllib.request.urlopen(url) as res:
+              data = json.loads(res.read().decode())
+
+          loc = data["location"]
+          cur = data["current"]["condition"]
+          day = data["forecast"]["forecastday"][0]
+          date_str = datetime.strptime(day["date"], "%Y-%m-%d").strftime("%d/%m/%Y")
+          hours = day["hour"]
+
+          hour_cells = "".join(f"<td>{h['time'].split(' ')[1]}</td>" for h in hours)
+          icon_cells = "".join(f'<td><img src="https:{h["condition"]["icon"]}" width="32" /></td>' for h in hours)
+          cond_cells = "".join(f'<td width="200px">{h["condition"]["text"]}</td>' for h in hours)
+          temp_cells = "".join(f"<td>{h['temp_c']} °C</td>" for h in hours)
+          wind_cells = "".join(f"<td>{h['wind_kph']} kph</td>" for h in hours)
+
+          table_html = f"""<details>
+            <summary><b>{loc['name']}, {loc['country']} - {date_str} (<img src="https:{cur['icon']}" width="25" /> {cur['text']})</b></summary>
+            <br />
+            <table>
+              <tr><th>Hour</th>{hour_cells}</tr>
+              <tr><th>Weather</th>{icon_cells}</tr>
+              <tr><th>Condition</th>{cond_cells}</tr>
+              <tr><th>Temperature</th>{temp_cells}</tr>
+              <tr><th>Wind</th>{wind_cells}</tr>
+            </table>
+          </details>"""
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              readme = f.read()
+
+          updated = re.sub(
+              r"<!-- WEATHER:START -->.*?<!-- WEATHER:END -->",
+              f"<!-- WEATHER:START -->\n{table_html}\n<!-- WEATHER:END -->",
+              readme,
+              flags=re.DOTALL,
+          )
+
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(updated)
+          EOF
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --staged --quiet || git commit -m "chore: update Phnom Penh weather forecast"
+          git push
