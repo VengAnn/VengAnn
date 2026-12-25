@@ -7,7 +7,7 @@
 Passionate about building modern mobile and web applications using Flutter, Laravel, Node.js, and Java technologies.
 
 <p>
-<strong>Flutter • Dart • Laravel • Node.js • Java • Firebase • REST API</strong>
+<strong>Flutter • Dart • Kotlin • Java • C# • .NET • JavaScript • TypeScript • React.js • Next.js • Angular • Laravel • Node.js • Spring Boot • Python • Firebase • REST API</strong>
 </p>
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=500&color=36BCF7&center=true&vCenter=true&width=850&height=40&lines=Flutter+%E2%80%A2+Dart+%E2%80%A2+Kotlin+%E2%80%A2+Java;C%23+%E2%80%A2+.NET+%E2%80%A2+JavaScript+%E2%80%A2+TypeScript;React.js+%E2%80%A2+Next.js+%E2%80%A2+Angular;Laravel+%E2%80%A2+Node.js+%E2%80%A2+Spring+Boot;Python+%E2%80%A2+Firebase+%E2%80%A2+REST+API" alt="Technology Skills" />
