@@ -120,13 +120,10 @@ Swagger / OpenAPI
 
 ---
 
-<div align="center">
-  <details>
-    <summary><b>🌤️ Current Weather in Cambodia</b></summary>
-    <br />
-    <img src="https://wttr.in/Phnom+Penh_0Qm_transparency=255.png" alt="Phnom Penh Weather" />
-  </details>
-</div>
+## 🌤️ Today's Weather Forecast in My Hometown
+
+<!-- WEATHER:START -->
+<!-- WEATHER:END -->
 
 ## 📫 Contact
 
