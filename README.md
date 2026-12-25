@@ -9,6 +9,9 @@ Passionate about building modern mobile and web applications using Flutter, Lara
 <p>
 <strong>Flutter • Dart • Laravel • Node.js • Java • Firebase • REST API</strong>
 </p>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=500&color=36BCF7&center=true&vCenter=true&width=850&height=40&lines=Flutter+%E2%80%A2+Dart+%E2%80%A2+Kotlin+%E2%80%A2+Java;C%23+%E2%80%A2+.NET+%E2%80%A2+JavaScript+%E2%80%A2+TypeScript;React.js+%E2%80%A2+Next.js+%E2%80%A2+Angular;Laravel+%E2%80%A2+Node.js+%E2%80%A2+Spring+Boot;Python+%E2%80%A2+Firebase+%E2%80%A2+REST+API" alt="Technology Skills" />
+</div>
 
 <p>
 ⚡ Explore more on my portfolio:
@@ -30,23 +33,88 @@ I have experience building scalable mobile and web applications with clean archi
 ---
 
 ## 🚀 Skills
+💻 Programming Languages
 
-- Flutter
-- Dart
-- JavaScript
-- Java
-- Python
-- HTML / CSS / Tailwind / Bootstrap
+Dart
 
-- Laravel
-- Node.js (Express)
-- Spring Boot
-- FlaskApi
+Java
 
-- MySQL
-- PostgreSQL
-- MongoDB
-- Firebase
+Kotlin
+
+C#
+
+JavaScript
+
+TypeScript
+
+PHP
+
+Python
+
+SQL
+
+HTML5 / CSS3
+
+📱 Mobile Development
+
+Flutter
+
+Android Development
+
+Native Android (Kotlin / Java)
+
+Firebase Integration
+
+Firebase Cloud Messaging (FCM)
+
+
+SQLite
+
+🌐 Frontend Development
+
+Next.js
+
+React.js
+
+Angular
+
+HTML5 / CSS3
+
+Tailwind CSS
+
+Bootstrap
+
+Responsive Web Design
+
+⚙️ Backend Development
+
+C#
+
+.NET
+
+Laravel
+
+Node.js
+
+Express.js
+
+Spring Boot
+
+Flask
+
+RESTful API Development
+
+API Integration
+
+SignalR
+
+WebSocket
+
+Authentication & Authorization
+
+JWT Authentication
+
+Swagger / OpenAPI
 
 ---
 
