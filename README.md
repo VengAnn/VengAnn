@@ -122,9 +122,9 @@ Swagger / OpenAPI
 
 <div align="center">
 
-### 🌤️ Current Weather
+### 🌤️ Current Weather in Cambodia
 
-<img src="https://wttr.in/Phnom+Penh?format=4" alt="Weather"/>
+<img src="https://wttr.in/Phnom+Penh.png" alt="Phnom Penh Weather" />
 
 </div>
 
