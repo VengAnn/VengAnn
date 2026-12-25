@@ -121,11 +121,11 @@ Swagger / OpenAPI
 ---
 
 <div align="center">
-
-### 🌤️ Current Weather in Cambodia
-
-<img src="https://wttr.in/Phnom+Penh.png" alt="Phnom Penh Weather" />
-
+  <details>
+    <summary><b>🌤️ Current Weather in Cambodia</b></summary>
+    <br />
+    <img src="https://wttr.in/Phnom+Penh_0Qm_transparency=255.png" alt="Phnom Penh Weather" />
+  </details>
 </div>
 
 ## 📫 Contact
