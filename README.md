@@ -120,6 +120,14 @@ Swagger / OpenAPI
 
 ---
 
+<div align="center">
+
+### 🌤️ Current Weather
+
+<img src="https://wttr.in/Phnom+Penh?format=4" alt="Weather"/>
+
+</div>
+
 ## 📫 Contact
 
 🌍 Location: [Phnom Penh, Cambodia](https://www.google.com/maps/search/?api=1&query=11.494018345844479,104.86954665887113)  
