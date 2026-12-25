@@ -26,10 +26,13 @@ Passionate about building modern mobile and web applications using Flutter, Lara
 
 ## 👨‍💻 About Me
 
-Hi, I'm **Kun Veng Ann**, a Full Stack Developer from Cambodia 🇰🇭 with a Bachelor's degree from **Thai Nguyen University of Technology, Vietnam 🇻🇳**.
+Hello! I'm **Kun Veng Ann**, a Full Stack Developer based in Cambodia 🇰🇭.
 
-I'm passionate about building modern mobile and web applications, developing scalable backend systems, and creating practical technology solutions. I enjoy exploring new technologies and turning ideas into real-world applications.
----
+🎓 **Education:** Bachelor's Degree, [Thai Nguyen University of Technology](https://tnut.edu.vn/), Vietnam 🇻🇳.
+
+💻 **Passionate about:** Building modern mobile and web applications, scalable backend systems, and innovative software solutions.
+
+🚀 **Always learning, improving, and turning ideas into real-world applications.**
 
 ## 🚀 Skills
 💻 Programming Languages
